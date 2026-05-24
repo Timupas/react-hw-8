@@ -1,0 +1,17 @@
+button:nth-child(1) {
+  background-color: rgb(47, 255, 47);
+  border: none;
+  border-radius: 10%;
+}
+
+button:nth-child(2) {
+  background-color: rgb(255, 255, 96);
+  border: none;
+  border-radius: 10%;
+}
+
+button:nth-child(3) {
+  background-color: rgb(255, 78, 78);
+  border: none;
+  border-radius: 10%;
+}
